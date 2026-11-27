@@ -1,0 +1,6 @@
+{
+  "name": "الكيميائي | منصة أ. محمد السيد",
+  "description": "منصة الكيمياء العضوية التفاعلية للأستاذ محمد السيد — محاضرات، ورش حل، مختبر التحويلات العضوية، واختبارات تدريبية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
