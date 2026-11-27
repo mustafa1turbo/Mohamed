@@ -67,7 +67,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.18 }}
-            className="fixed inset-0 bg-slate-950/60 backdrop-blur-sm"
+            className="fixed inset-0 bg-black/70 backdrop-blur-sm"
           />
 
           {/* Responsive Container: Mobile Bottom Sheet / Desktop Side Drawer */}
@@ -76,23 +76,23 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 24 }}
             transition={{ duration: 0.22, ease: [0.16, 1, 0.3, 1] }}
-            className="relative z-10 flex max-h-[86dvh] w-full flex-col rounded-t-3xl border-t border-slate-200 bg-white shadow-2xl md:h-full md:max-h-full md:w-[440px] md:rounded-none md:border-t-0 md:border-r md:border-slate-200 dark:border-slate-800 dark:bg-[#10171D]"
+            className="relative z-10 flex max-h-[86dvh] w-full flex-col rounded-t-3xl border-t border-slate-200 bg-white shadow-2xl md:h-full md:max-h-full md:w-[440px] md:rounded-none md:border-t-0 md:border-r md:border-slate-200 dark:border-zinc-800 dark:bg-[#101013]"
           >
             {/* Mobile Thumb Drag Handle */}
             <div className="flex justify-center pt-3 pb-1 md:hidden" aria-hidden="true">
-              <div className="h-1.5 w-11 rounded-full bg-slate-300 dark:bg-slate-700" />
+              <div className="h-1.5 w-11 rounded-full bg-slate-300 dark:bg-zinc-700" />
             </div>
 
             {/* Drawer Header with Redesigned Circular Close Button */}
-            <div className="flex items-center justify-between gap-3 border-b border-slate-200 px-5 py-3.5 dark:border-slate-800">
+            <div className="flex items-center justify-between gap-3 border-b border-slate-200 px-5 py-3.5 dark:border-zinc-800">
               <div className="min-w-0">
                 <h2
                   id="drawer-curriculum-title"
-                  className="font-display truncate text-lg font-bold text-slate-900 dark:text-slate-50"
+                  className="font-display truncate text-lg font-bold text-slate-900 dark:text-zinc-50"
                 >
                   قائمة المحاضرات والورش
                 </h2>
-                <p className="mt-0.5 text-xs text-slate-500 dark:text-slate-400 tabular-nums">
+                <p className="mt-0.5 text-xs text-slate-500 dark:text-zinc-400 tabular-nums">
                   {lessons.length} محاضرات
                 </p>
               </div>
@@ -100,10 +100,10 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
             </div>
 
             {/* Search & Segmented Category Filter */}
-            <div className="space-y-3 border-b border-slate-200 px-5 py-3.5 dark:border-slate-800">
+            <div className="space-y-3 border-b border-slate-200 px-5 py-3.5 dark:border-zinc-800">
               <div className="relative">
                 <Search
-                  className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-slate-400"
+                  className="pointer-events-none absolute top-1/2 right-3.5 h-4 w-4 -translate-y-1/2 text-slate-400 dark:text-zinc-500"
                   aria-hidden="true"
                 />
                 <label htmlFor="drawer-lesson-search" className="sr-only">
@@ -115,7 +115,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="ابحث بالعنوان أو اسم المركب..."
-                  className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:bg-white focus:outline-none dark:border-slate-700 dark:bg-[#151F28] dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-emerald-500"
+                  className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50 pr-10 pl-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-emerald-600 focus:bg-white focus:outline-none dark:border-zinc-800 dark:bg-[#18181C] dark:text-zinc-100 dark:placeholder:text-zinc-500 dark:focus:border-emerald-500"
                 />
               </div>
 
@@ -136,7 +136,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                       className={`min-h-[38px] rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors whitespace-nowrap shrink-0 ${
                         active
                           ? 'bg-emerald-700 text-white dark:bg-emerald-600'
-                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900 dark:bg-[#18222C] dark:text-slate-300 dark:hover:bg-[#1F2C38]'
+                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200 hover:text-slate-900 dark:bg-[#18181C] dark:text-zinc-400 dark:hover:bg-[#222228] dark:hover:text-zinc-100'
                       }`}
                     >
                       {tab.label}
@@ -150,7 +150,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
             <div className="flex-1 overflow-y-auto px-4 py-3 pb-safe">
               {filtered.length === 0 ? (
                 <div className="flex flex-col items-center justify-center py-12 text-center">
-                  <p className="text-sm font-semibold text-slate-700 dark:text-slate-300">
+                  <p className="text-sm font-semibold text-slate-700 dark:text-zinc-300">
                     لا توجد محاضرات مطابقة لبحثك
                   </p>
                   <button
@@ -159,7 +159,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                       setCategory('all');
                       setQuery('');
                     }}
-                    className="mt-3 min-h-[44px] rounded-xl border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+                    className="mt-3 min-h-[44px] rounded-xl border border-slate-300 px-4 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-50 dark:border-zinc-700 dark:text-zinc-200 dark:hover:bg-zinc-800"
                   >
                     عرض جميع المحاضرات
                   </button>
@@ -180,8 +180,8 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                           }}
                           className={`group flex w-full items-center gap-3.5 rounded-2xl border p-3 text-right transition-all duration-150 min-h-[68px] ${
                             isActive
-                              ? 'border-emerald-600/70 bg-emerald-50/80 dark:border-emerald-500/60 dark:bg-emerald-950/35'
-                              : 'border-slate-200/80 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-[#151E26] dark:hover:border-slate-700 dark:hover:bg-[#1A252F]'
+                              ? 'border-emerald-600/70 bg-emerald-50/80 dark:border-emerald-500/50 dark:bg-[#141E1A]'
+                              : 'border-slate-200/80 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-zinc-800 dark:bg-[#151519] dark:hover:border-zinc-700 dark:hover:bg-[#1C1C22]'
                           }`}
                         >
                           <span
@@ -189,8 +189,8 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                               isActive
                                 ? 'bg-emerald-700 text-white dark:bg-emerald-600'
                                 : isCompleted
-                                  ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300'
-                                  : 'bg-slate-100 text-slate-700 dark:bg-[#1F2B36] dark:text-slate-300'
+                                  ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300'
+                                  : 'bg-slate-100 text-slate-700 dark:bg-[#1F1F25] dark:text-zinc-300'
                             }`}
                           >
                             {isActive ? (
@@ -203,7 +203,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                           </span>
 
                           <div className="min-w-0 flex-1">
-                            <div className="flex items-center gap-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                            <div className="flex items-center gap-1.5 text-[11px] font-medium text-slate-500 dark:text-zinc-400">
                               <span className="whitespace-nowrap shrink-0">
                                 {lesson.categoryLabel}
                               </span>
@@ -214,7 +214,7 @@ export const CurriculumDrawer: React.FC<CurriculumDrawerProps> = ({
                                 {lesson.featuredFormula}
                               </span>
                             </div>
-                            <p className="mt-0.5 truncate text-sm font-bold text-slate-900 dark:text-slate-50">
+                            <p className="mt-0.5 truncate text-sm font-bold text-slate-900 dark:text-zinc-50">
                               {lesson.title}
                             </p>
                           </div>

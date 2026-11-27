@@ -12,7 +12,7 @@ export const ThemeMorphToggle: React.FC<ThemeMorphToggleProps> = ({ isDark, onTo
       onClick={onToggle}
       aria-label={isDark ? 'التبديل إلى الوضع الفاتح' : 'التبديل إلى الوضع الداكن'}
       title={isDark ? 'الوضع الفاتح' : 'الوضع الداكن'}
-      className="group inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-xl border border-slate-300/90 bg-white px-3 text-xs font-semibold text-slate-800 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-emerald-700/50 hover:bg-slate-50 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-slate-700/90 dark:bg-[#151F28] dark:text-slate-100 dark:hover:border-emerald-500/50 dark:hover:bg-[#1B2834] whitespace-nowrap shrink-0"
+      className="group inline-flex min-h-[44px] min-w-[44px] items-center justify-center gap-2 rounded-xl border border-slate-300/90 bg-white px-3 text-xs font-semibold text-slate-800 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:border-emerald-700/50 hover:bg-slate-50 active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:border-zinc-700/90 dark:bg-[#18181C] dark:text-zinc-100 dark:hover:border-emerald-500/50 dark:hover:bg-[#222228] whitespace-nowrap shrink-0"
     >
       <span className="relative flex h-5 w-5 items-center justify-center">
         {isDark ? (

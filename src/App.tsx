@@ -122,9 +122,9 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#F6F8F7] text-[#0F172A] transition-colors duration-200 dark:bg-[#0B1014] dark:text-[#F1F5F9]">
+      <div className="min-h-screen bg-[#F6F8F7] text-[#0F172A] transition-colors duration-200 dark:bg-[#09090B] dark:text-[#F4F4F5]">
         {/* Sticky Top Header — Strictly follows 3-Zone Top Bar Contract */}
-        <header className="sticky top-0 z-30 h-[52px] border-b border-slate-200/90 bg-white/90 backdrop-blur-md md:h-16 dark:border-slate-800/90 dark:bg-[#0B1014]/90">
+        <header className="sticky top-0 z-30 h-[52px] border-b border-slate-200/90 bg-white/90 backdrop-blur-md md:h-16 dark:border-zinc-800/90 dark:bg-[#09090B]/92">
           <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-8 px-4 sm:px-6 lg:px-8">
             {/* Zone 1: Single-line Brand Wordmark */}
             <button
@@ -133,7 +133,7 @@ export default function App() {
               className="flex items-center gap-2.5 text-right focus-visible:outline-2 focus-visible:outline-emerald-600 whitespace-nowrap shrink-0"
             >
               <BenzeneCrestIcon className="h-7 w-7 text-emerald-700 dark:text-emerald-400 shrink-0" />
-              <span className="font-display text-base font-extrabold tracking-tight text-slate-900 sm:text-lg dark:text-slate-50 whitespace-nowrap shrink-0">
+              <span className="font-display text-base font-extrabold tracking-tight text-slate-900 sm:text-lg dark:text-zinc-50 whitespace-nowrap shrink-0">
                 الكيميائي · أ. محمد السيد
               </span>
             </button>
@@ -154,7 +154,7 @@ export default function App() {
                     className={`relative py-2 transition-colors whitespace-nowrap shrink-0 ${
                       active
                         ? 'text-emerald-700 dark:text-emerald-400'
-                        : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                        : 'text-slate-600 hover:text-slate-900 dark:text-zinc-400 dark:hover:text-zinc-100'
                     }`}
                   >
                     {item.label}
@@ -221,8 +221,8 @@ export default function App() {
         </main>
 
         {/* Quiet Editorial Footer (Desktop) */}
-        <footer className="hidden md:block border-t border-slate-200/80 bg-white/60 py-6 dark:border-slate-800/80 dark:bg-[#0D1318]">
-          <div className="mx-auto flex max-w-7xl items-center justify-between px-6 text-xs text-slate-500 lg:px-8 dark:text-slate-400">
+        <footer className="hidden md:block border-t border-slate-200/80 bg-white/60 py-6 dark:border-zinc-800/80 dark:bg-[#0C0C0F]">
+          <div className="mx-auto flex max-w-7xl items-center justify-between px-6 text-xs text-slate-500 lg:px-8 dark:text-zinc-400">
             <p>الكيميائي · أ. محمد السيد</p>
             <button
               type="button"
@@ -237,7 +237,7 @@ export default function App() {
         {/* Fixed Mobile Bottom Navigation Bar (Thumb Zone, 64px height) */}
         <nav
           aria-label="القائمة السفلية للهاتف"
-          className="fixed right-0 bottom-0 left-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur-md pb-safe md:hidden dark:border-slate-800 dark:bg-[#0E151B]/95"
+          className="fixed right-0 bottom-0 left-0 z-30 border-t border-slate-200 bg-white/95 backdrop-blur-md pb-safe md:hidden dark:border-zinc-800 dark:bg-[#0C0C0F]/95"
         >
           <div className="grid h-16 grid-cols-4 items-center">
             {navItems.map((item) => {
@@ -252,7 +252,7 @@ export default function App() {
                   className={`relative flex h-full min-h-[44px] flex-col items-center justify-center gap-1 transition-colors ${
                     active
                       ? 'text-emerald-700 dark:text-emerald-400'
-                      : 'text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200'
+                      : 'text-slate-500 hover:text-slate-800 dark:text-zinc-400 dark:hover:text-zinc-200'
                   }`}
                 >
                   {active && (

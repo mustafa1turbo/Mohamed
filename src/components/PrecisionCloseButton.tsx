@@ -17,7 +17,7 @@ export const PrecisionCloseButton: React.FC<PrecisionCloseButtonProps> = ({
       onClick={onClick}
       aria-label={label}
       title={label}
-      className={`group relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-700 ring-1 ring-slate-200/90 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-slate-900 hover:text-white hover:ring-slate-900 active:scale-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:bg-slate-800/90 dark:text-slate-200 dark:ring-slate-700/80 dark:hover:bg-emerald-600 dark:hover:text-white dark:hover:ring-emerald-500 ${className}`}
+      className={`group relative inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-slate-100 text-slate-700 ring-1 ring-slate-200/90 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-slate-900 hover:text-white hover:ring-slate-900 active:scale-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-600 dark:bg-zinc-800 dark:text-zinc-200 dark:ring-zinc-700 dark:hover:bg-emerald-600 dark:hover:text-white dark:hover:ring-emerald-500 ${className}`}
     >
       <svg
         viewBox="0 0 24 24"
